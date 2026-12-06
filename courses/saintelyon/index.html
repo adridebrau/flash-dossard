@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SaintéLyon : revente officielle de dossards | Flash Dossard</title>
+<meta name="description" content="Course complète ? SaintéLyon (novembre 2027 (date à confirmer)) : transfert nominatif, dates de revente et lien officiel. Flash Dossard te prévient au bon moment.">
+<link rel="canonical" href="https://adridebrau.github.io/flash-dossard/courses/saintelyon/">
+<meta name="theme-color" content="#12140F">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsEvent","name":"SaintéLyon","location":{"@type":"Place","name":"Saint-Étienne → Lyon","address":{"@type":"PostalAddress","addressLocality":"Saint-Étienne → Lyon","addressCountry":"FR"}},"url":"https://www.saintelyon.com"}</script>
+</head>
+<body data-slug="saintelyon">
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a href="../../index.html" class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M13.5 2 L4.5 13.5 H11 L9.5 22 L19.5 9.5 H13 Z" fill="#12140F"/></svg></span>
+      <span class="brand-name">Flash <span class="hl">Dossard</span></span>
+    </a>
+    <nav class="nav">
+      <a href="../../index.html#courses">Les courses</a>
+      <a href="../../compte.html">Mon espace</a>
+      <a href="../../index.html#suivre-saintelyon" class="nav-cta">Créer une alerte</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap crumb"><a href="../../index.html#courses">← Toutes les courses</a></div>
+
+<main class="wrap fiche">
+  <div class="fiche-head">
+    <h1>SaintéLyon</h1>
+    <p>Saint-Étienne → Lyon (69) · novembre 2027 (date à confirmer) · Trail · 80 km</p>
+  </div>
+
+  <section class="panel">
+    <h2>Revente officielle</h2>
+    <dl class="facts">
+      <div><dt>Cession autorisée</dt><dd>Oui, uniquement par le canal officiel</dd></div>
+      <div><dt>Mécanisme</dt><dd>Transfert nominatif depuis l’espace coureur, plus une liste d’attente</dd></div>
+      <div><dt>État</dt><dd><span class="pill pill-unknown" id="status">Dates 2027 non publiées</span></dd></div>
+      <div><dt>Fenêtre de revente</dt><dd>Non publiée pour 2027 · Transferts jusqu’au 18 nov. 2026 à 19 h ; liste d’attente ouverte le 13 nov.</dd></div>
+      <div><dt>Date limite de cession</dt><dd>Non publiée</dd></div>
+      <div><dt>Dossards détectés</dt><dd>Veille pas encore active</dd></div>
+    </dl>
+    <p style="margin-top:14px">Le coureur qui renonce saisit ton email dans son espace ; tu reçois un lien pour finaliser l&#39;inscription. Une liste d&#39;attente ouvre aussi peu avant la course.</p>
+    <div class="cta-row">
+      <a class="btn" href="https://www.saintelyon.com" target="_blank" rel="noopener">Aller sur saintelyon.com</a>
+      <a class="btn-ghost" href="../../index.html#suivre-saintelyon">Suivre cette course</a>
+    </div>
+  </section>
+
+
+  <section class="panel" id="echange" data-collects="true">
+    <h2>Bourse d'échange entre coureurs</h2>
+    <p>Le règlement de cette course autorise le transfert à une personne désignée. C'est gratuit : on propose chaque dossard au premier coureur de la file, qui a 24 h pour accepter, puis on vous met en contact.</p>
+    <p class="note" id="exStats"></p>
+    <p class="ex-who" id="exWho" hidden></p>
+    <div class="ex-grid">
+      <form class="ex-form" id="sellForm" novalidate>
+        <h3>Je cède mon dossard</h3>
+        <input type="hidden" name="distance" value="80">
+        <label class="ex-mail" for="sellMail">Ton email</label>
+        <input class="ex-mail" id="sellMail" name="email" type="email" autocomplete="email" required>
+        <label class="check"><input type="checkbox" name="pledge" required> Je ferai le transfert par l’outil officiel de la course et je n’enverrai ni pièce d’identité, ni QR code, ni PPS.</label>
+        <button type="submit">Déposer mon dossard</button>
+      </form>
+      <form class="ex-form" id="buyForm" novalidate>
+        <h3>Je cherche un dossard</h3>
+        <input type="hidden" name="distance" value="80">
+        <label class="ex-mail" for="buyMail">Ton email</label>
+        <input class="ex-mail" id="buyMail" name="email" type="email" autocomplete="email" required>
+        <p class="note">Tu entres dans la file. Quand un dossard est déposé, il t’est proposé si tu es premier ; sans réponse sous 24 h, tu perds ta place.</p>
+        <button type="submit">Entrer dans la file</button>
+      </form>
+    </div>
+    <p class="form-error" id="exError" hidden></p>
+    <p class="ex-msg" id="exMsg" hidden></p>
+    <dl class="facts">
+      <div><dt>Transfert</dt><dd>Le cédant ouvre son inscription depuis l&#39;email de confirmation, choisit le transfert et saisit l&#39;email de l&#39;acheteur. L&#39;acheteur reçoit un lien pour finaliser l&#39;inscription au tarif en vigueur ; l&#39;organisateur rembourse le cédant, moins les frais.</dd></div>
+      <div><dt>Paiement</dt><dd>L’organisateur encaisse lui-même l’acheteur au tarif en vigueur et rembourse le vendeur : aucun argent ne passe entre vous.</dd></div>
+      <div><dt>Date limite</dt><dd>Pas encore publiée pour 2027</dd></div>
+    </dl>
+  </section>
+
+  <section class="panel">
+    <h2>Ton alerte : ouverture / clôture</h2>
+    <p>Tu es prévenu quand la période de transfert ou la liste d’attente ouvre, et peu avant la date limite. Les alertes s'arrêtent à la date limite de cession.</p>
+  </section>
+
+  <section class="panel">
+    <h2>Pourquoi on la suit</h2>
+    <p>20 000 dossards partis en moins d’1 h. 15 069 participants en 2025 (Miles Republic).</p>
+    <p class="note">Informations vérifiées le dim. 6 déc. 2026. Vérifie toujours sur le site officiel avant d'acheter.</p>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <span>Flash Dossard ne vend aucun dossard et ne touche aucun paiement. Chaque lien mène à la revente officielle de la course.</span>
+  </div>
+</footer>
+
+<script src="../../config.js"></script>
+<script src="../../data.js"></script>
+<script src="../../core.js"></script>
+<script src="../../account.js"></script>
+<script src="../../fiche.js"></script>
+</body>
+</html>
