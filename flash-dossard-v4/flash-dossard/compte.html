@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mon espace · Flash Dossard</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#12140F">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a href="index.html" class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M13.5 2 L4.5 13.5 H11 L9.5 22 L19.5 9.5 H13 Z" fill="#12140F"/></svg></span>
+      <span class="brand-name">Flash <span class="hl">Dossard</span></span>
+    </a>
+    <nav class="nav">
+      <a href="index.html#courses">Les courses</a>
+      <a href="index.html#alertes" class="nav-cta">Créer une alerte</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap fiche">
+  <div class="fiche-head">
+    <h1>Mon espace</h1>
+    <p id="who">Tes échanges de dossards et tes alertes.</p>
+  </div>
+
+  <section class="panel" id="offline" hidden>
+    <h2>Pas encore ouvert</h2>
+    <p>Les comptes ne sont pas encore branchés. En attendant, chaque fiche de course donne le lien officiel et les dates connues.</p>
+  </section>
+
+  <section class="panel" id="login" hidden>
+    <h2>Connexion</h2>
+    <p>Pas de mot de passe : indique ton email, on t'envoie un lien de connexion.</p>
+    <form class="alert-form plain" id="loginForm" novalidate>
+      <label for="loginMail">Ton email</label>
+      <input id="loginMail" type="email" autocomplete="email" required>
+      <p class="form-error" id="loginError" hidden></p>
+      <button type="submit">Recevoir le lien</button>
+    </form>
+    <p class="ex-msg" id="loginMsg" hidden></p>
+  </section>
+
+  <section class="panel" id="exchanges" hidden>
+    <h2>Mes échanges</h2>
+    <p class="form-error" id="exError" hidden></p>
+    <div id="exList" class="ex-list"></div>
+  </section>
+
+  <section class="panel" id="follows" hidden>
+    <h2>Mes alertes</h2>
+    <div id="followList" class="ex-list"></div>
+  </section>
+
+  <p id="logoutRow" hidden><button type="button" class="btn-ghost" id="logout">Se déconnecter</button></p>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <span>Ne transmets jamais ta pièce d'identité, ton QR code de retrait ni ton PPS : le transfert se fait uniquement par l'outil officiel de la course.</span>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="core.js"></script>
+<script src="account.js"></script>
+<script src="compte.js"></script>
+</body>
+</html>
